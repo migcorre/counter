@@ -1,0 +1,6 @@
+set vars(DESIGN,ABS_MAIN_PATH_WORK) "/home/agankap/dynamics/projects/counter"
+set vars(DESIGN,TOP_NAME) "counter"
+set vars(DESIGN,INPUTS) "../inputs"
+set vars(DESIGN,OUTPUTS_DIR) "../outputs"
+set vars(DESIGN,RTL_DIR) "../inputs/rtl"
+set vars(DESIGN,SCRIPTS_DIR) "../scripts"
